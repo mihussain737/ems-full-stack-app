@@ -1,9 +1,14 @@
-import React from 'react'
+import React from "react";
+import { BrowserRouter, Routes } from "react-router-dom";
+import Navbar from "./components/Header/Navbar";
 
 const App = () => {
   return (
-    <div className='text-red-700'>App</div>
-  )
-}
+    <BrowserRouter>
+      <Navbar />
+      <Routes></Routes>
+    </BrowserRouter>
+  );
+};
 
-export default App
+export default App;
