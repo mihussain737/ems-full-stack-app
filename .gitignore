@@ -1,0 +1,136 @@
+# ==========================================
+# Java / Spring Boot / Maven
+# ==========================================
+HELP.md
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Keep Maven Wrapper files
+!**/.mvn/
+!**/.mvn/wrapper/
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# ==========================================
+# React / Node.js / Vite
+# ==========================================
+**/node_modules/
+**/dist/
+**/coverage/
+**/.vite/
+**/.cache/
+*.tsbuildinfo
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# Environment Variables and Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# Allow public frontend configuration
+!ems-frontend-app/.env.development
+!ems-frontend-app/.env.production
+
+# ==========================================
+# STS / Eclipse
+# ==========================================
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# ==========================================
+# IntelliJ IDEA
+# ==========================================
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# ==========================================
+# NetBeans
+# ==========================================
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+build/
+
+# ==========================================
+# VS Code
+# ==========================================
+.vscode/
+
+# ==========================================
+# Application Logs
+# ==========================================
+*.log
+logs/
+*.pid
+*.hprof
+
+# ==========================================
+# Docker
+# ==========================================
+docker-compose.override.yml
+compose.override.yml
+.docker/
+
+# ==========================================
+# Terraform
+# ==========================================
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Keep Terraform dependency lock file
+!.terraform.lock.hcl
+
+# ==========================================
+# AWS Credentials and Security
+# ==========================================
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+secrets.json
+
+# ==========================================
+# Operating System
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Temporary Files
+# ==========================================
+*.tmp
+*.bak
+*.swp
+*.swo
