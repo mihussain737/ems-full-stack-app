@@ -8,7 +8,7 @@ const Navbar = () => {
   const publicNavItems = [
     { name: "Login", path: "/login", icon: LogIn },
     { name: "SignUp", path: "/signup", icon: UserPlus },
-    { name: "Employee", path: "/employee", icon: UserPlus2 },
+    { name: "Employee", path: "/employees", icon: UserPlus2 },
   ];
 
   const navItems = !token ? publicNavItems : [];
