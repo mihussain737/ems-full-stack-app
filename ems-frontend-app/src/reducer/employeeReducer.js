@@ -18,7 +18,7 @@ export const EmployeeReducer=(state=initialState, action)=>{
             return{
                 employee:action.payload,
                 loading:false,
-                error:null``
+                error:null
             }
         
         default:
